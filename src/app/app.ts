@@ -9,5 +9,6 @@ import { CommonModule } from '@angular/common';
   styleUrls: ['./app.css']
 })
 export class AppComponent {
- title: string = 'Cyber Security - Certified Ethical HackingbProgram';
+  title: string='Cyber Security Certified Ethical Hacking Program';
   }
+
