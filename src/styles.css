@@ -75,7 +75,7 @@ body, html {
     font-size: 1.1rem;
   }
 
-  .highlights {
+  #highlights {
   padding: 60px 20px;
   background: #f9fafc;
   text-align: center;
